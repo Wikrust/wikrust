@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wikrust</title>
+  <meta name="description" content="Wikrust – oyunlar ve yazılım projeleri için modern çözümler." />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #121826;
+      --text: #e6e9ef;
+      --muted: #9aa4b2;
+      --accent: #4f8cff;
+      --accent-2: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #0b0f14 0%, #0b1220 100%);
+      color: var(--text);
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+    header {
+      position: sticky; top: 0; backdrop-filter: blur(8px);
+      background: rgba(11,15,20,.6); border-bottom: 1px solid rgba(255,255,255,.06);
+      z-index: 10;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { font-weight: 800; letter-spacing: .4px; }
+    .nav a { opacity: .9; }
+    .nav a:hover { opacity: 1; }
+
+    .hero { padding: 80px 0 48px; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 32px; }
+    .badge { display: inline-flex; gap: 8px; align-items: center; background: rgba(79,140,255,.12); color: #cfe0ff; padding: 6px 10px; border-radius: 999px; font-size: 12px; }
+    h1 { font-size: clamp(32px, 4vw, 52px); line-height: 1.05; margin: 12px 0; }
+    p.lead { color: var(--muted); font-size: 18px; }
+    .cta { display: flex; gap: 12px; margin-top: 20px; }
+    .btn { padding: 12px 16px; border-radius: 12px; background: var(--accent); color: white; font-weight: 600; border: 0; cursor: pointer; }
+    .btn.secondary { background: transparent; border: 1px solid rgba(255,255,255,.14); }
+    .card { background: radial-gradient(120% 120% at 0% 0%, #18203a 0%, var(--card) 40%); border: 1px solid rgba(255,255,255,.08); border-radius: 16px; padding: 20px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; }
+    .feature h3 { margin: 8px 0; }
+    .feature p { color: var(--muted); }
+
+    .section { padding: 56px 0; }
+    .section h2 { font-size: 32px; margin-bottom: 12px; }
+
+    .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .pill { display: inline-block; padding: 6px 10px; border-radius: 999px; background: rgba(34,197,94,.12); color: #c9f2da; font-size: 12px; }
+
+    footer { border-top: 1px solid rgba(255,255,255,.08); color: var(--muted); }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .features, .projects { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">WIKRUST</div>
+      <nav style="display:flex; gap:16px">
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">🚀 Oyun & Yazılım</span>
+          <h1>Wikrust ile fikirden ürüne</h1>
+          <p class="lead">Oyunlar, web projeleri ve şirketlere özel yazılımlar. Hızlı, temiz ve ölçeklenebilir.</p>
+          <div class="cta">
+            <a class="btn" href="#iletisim">İletişime Geç</a>
+            <a class="btn secondary" href="#projeler">Projeleri Gör</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Ne yapıyoruz?</h3>
+          <ul>
+            <li>🎮 Oyun geliştirme</li>
+            <li>🌐 Web siteleri & paneller</li>
+            <li>⚙️ Özel yazılımlar</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="ozellikler" class="section">
+      <div class="container">
+        <h2>Özellikler</h2>
+        <div class="features">
+          <div class="card feature"><h3>Hızlı Teslim</h3><p>Kısa sürede çalışan prototipler.</p></div>
+          <div class="card feature"><h3>Modern Stack</h3><p>Güncel ve sürdürülebilir teknolojiler.</p></div>
+          <div class="card feature"><h3>Ölçeklenebilir</h3><p>Büyümeye hazır mimari.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projeler" class="section">
+      <div class="container">
+        <h2>Projeler</h2>
+        <div class="projects">
+          <div class="card">
+            <span class="pill">Oyun</span>
+            <h3>Survivors</h3>
+            <p>Kısa sürede geliştirilen, arcade tarzı hayatta kalma oyunu.</p>
+            <a href="https://rosebud.ai/p/be63048d-bace-4747-986b-19475df29abd" target="_blank" style="color:#4f8cff; font-weight:600">Oyunu Gör →</a>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="iletisim" class="section">
+      <div class="container">
+        <h2>İletişim</h2>
+        <div class="card">
+          <p><strong>Bizimle iletişime geçmek için:</strong></p>
+          <p style="color:var(--muted)">Aşağıdaki formu doldurun, en kısa sürede dönüş yapalım.</p>
+          <a class="btn" href="https://form.jotform.com/253093593297064" target="_blank">İletişim Formuna Git</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Wikrust</div>
+  </footer>
+</body>
+</html>
